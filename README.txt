@@ -1,1 +1,1 @@
-Upload all files to the root of an HTTPS static website (e.g. GitHub Pages). Open in iPhone Safari, allow microphone, then Share > Add to Home Screen. Use headphones for metronome. Single-note prototype; exact song rhythm and chords are not implemented. Repeated notes require a brief silence. Audio stays in the browser.
+Upload all files including the four art JPEGs to the repository root. V7 removes backdrop filters and fixed background compositing. Pitch engine unchanged from V6.
